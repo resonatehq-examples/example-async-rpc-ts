@@ -38,7 +38,7 @@ Or with Bun:
 bun install
 ```
 
-This example application requires that a [Resonate Server](https://docs.resonatehq.io/get-started/server-quickstart) is running locally.
+This example application requires that a [Resonate Server](https://docs.resonatehq.io/deploy/run-server) is running locally.
 
 ```shell
 brew install resonatehq/tap/resonate
